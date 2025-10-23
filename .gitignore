@@ -1,0 +1,4 @@
+amazon_key.pem
+prepared_datasets/
+train_results/
+.venv/
